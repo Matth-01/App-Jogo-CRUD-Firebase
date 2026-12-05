@@ -1,0 +1,191 @@
+[
+  {
+    "uid": "8J6CsvqIJHSzSrl5tIIucibUoWz1",
+    "email": "conta4@teste.com",
+    "emailVerified": false,
+    "disabled": false,
+    "metadata": {
+      "lastSignInTime": "Sat, 05 Dec 2026 16:22:24 GMT",
+      "creationTime": "Sat, 05 Dec 2026 14:59:14 GMT",
+      "lastRefreshTime": "Sat, 05 Dec 2026 16:22:24 GMT"
+    },
+    "passwordHash": "iQzAm3JsT2oBEOwTfPqLAlY6cWQtqiy9gw0OquLMeWUBHFfadumrmWWIJEwDk-kMDzE3nXLB2YhdDNEvjbtlvg==",
+    "passwordSalt": "ctuDE4u3ELNeug==",
+    "tokensValidAfterTime": "Sat, 05 Dec 2026 14:59:14 GMT",
+    "providerData": [
+      {
+        "uid": "conta4@teste.com",
+        "email": "conta4@teste.com",
+        "providerId": "password"
+      }
+    ]
+  },
+  {
+    "uid": "EK0vx0peMtX2VvJx0NpfPk5Msqp2",
+    "email": "conta8@teste.com",
+    "emailVerified": false,
+    "disabled": false,
+    "metadata": {
+      "lastSignInTime": "Sat, 05 Dec 2026 15:05:56 GMT",
+      "creationTime": "Sat, 05 Dec 2026 15:00:41 GMT",
+      "lastRefreshTime": "Sat, 05 Dec 2026 15:05:56 GMT"
+    },
+    "passwordHash": "ISGrjoYMVAby91uWdhUjD6_vXRwZU_BA7e-pkrZBGsVrDQLltFEuW9quDS1e1lqdnIs8wKKMBgBNocoyaAldGQ==",
+    "passwordSalt": "RTa2Ra5KnRdiTA==",
+    "tokensValidAfterTime": "Sat, 05 Dec 2026 15:00:41 GMT",
+    "providerData": [
+      {
+        "uid": "conta8@teste.com",
+        "email": "conta8@teste.com",
+        "providerId": "password"
+      }
+    ]
+  },
+  {
+    "uid": "KtxUC5jSR3YuFrFhDffwDRPP3dF3",
+    "email": "conta3@teste.com",
+    "emailVerified": false,
+    "disabled": false,
+    "metadata": {
+      "lastSignInTime": "Sat, 05 Dec 2026 15:09:30 GMT",
+      "creationTime": "Sat, 05 Dec 2026 14:58:50 GMT",
+      "lastRefreshTime": "Sat, 05 Dec 2026 15:09:30 GMT"
+    },
+    "passwordHash": "i28PLq3aYk3NgS05CXA9eoi8elZZvcFLempxsfdCy_pc5jt3sd_pBXkow0N53bP3rG6VozFaeVwWvBmorJJvlA==",
+    "passwordSalt": "H1JWvaTa9EhyVg==",
+    "tokensValidAfterTime": "Sat, 05 Dec 2026 14:58:50 GMT",
+    "providerData": [
+      {
+        "uid": "conta3@teste.com",
+        "email": "conta3@teste.com",
+        "providerId": "password"
+      }
+    ]
+  },
+  {
+    "uid": "RDLu6imOi7PvSEO0l9LsZiJw0Vj1",
+    "email": "conta6@teste.com",
+    "emailVerified": false,
+    "disabled": false,
+    "metadata": {
+      "lastSignInTime": "Sat, 05 Dec 2026 15:12:43 GMT",
+      "creationTime": "Sat, 05 Dec 2026 15:00:01 GMT",
+      "lastRefreshTime": "Sat, 05 Dec 2026 15:12:43 GMT"
+    },
+    "passwordHash": "jESqYeBZYj6Sce9qiYkZMeqIXfdQb08wz5vDgnowRxs1Pl3MC-92S_duzfFRjOZlLarzrLBCD9LqCvvx8jAwDQ==",
+    "passwordSalt": "sp0y7D3kn1LjGg==",
+    "tokensValidAfterTime": "Sat, 05 Dec 2026 15:00:01 GMT",
+    "providerData": [
+      {
+        "uid": "conta6@teste.com",
+        "email": "conta6@teste.com",
+        "providerId": "password"
+      }
+    ]
+  },
+  {
+    "uid": "eG2asSu16yQYdDVKN3ZNsp9c42I2",
+    "email": "conta5@teste.com",
+    "emailVerified": false,
+    "disabled": false,
+    "metadata": {
+      "lastSignInTime": "Sat, 05 Dec 2026 15:09:50 GMT",
+      "creationTime": "Sat, 05 Dec 2026 14:59:40 GMT",
+      "lastRefreshTime": "Sat, 05 Dec 2026 15:09:50 GMT"
+    },
+    "passwordHash": "4gSFBsnq_60vYnHw6v_7wfCbh8zhZzoXoCVPLNejynB09555rZEicqmhZbHXFdKxT0-VO__KQGxIoDMCWicm2g==",
+    "passwordSalt": "upaO8dvxAtiiYw==",
+    "tokensValidAfterTime": "Sat, 05 Dec 2026 14:59:40 GMT",
+    "providerData": [
+      {
+        "uid": "conta5@teste.com",
+        "email": "conta5@teste.com",
+        "providerId": "password"
+      }
+    ]
+  },
+  {
+    "uid": "nhXKyqDxaDacEWghkt4oFI77YE43",
+    "email": "conta7@teste.com",
+    "emailVerified": false,
+    "disabled": false,
+    "metadata": {
+      "lastSignInTime": "Sat, 05 Dec 2026 15:00:22 GMT",
+      "creationTime": "Sat, 05 Dec 2026 15:00:22 GMT",
+      "lastRefreshTime": "Sat, 05 Dec 2026 15:00:22 GMT"
+    },
+    "passwordHash": "i2WTtbIpuwfgRORTHgKvYlOktWfCDM4__kpZxKbreZXKch4yZDWsQqYiWdqIXj-I0p9Z_e1z-PXCFTTu7mbc6A==",
+    "passwordSalt": "uIxdwi4QcK_B1Q==",
+    "tokensValidAfterTime": "Sat, 05 Dec 2026 15:00:22 GMT",
+    "providerData": [
+      {
+        "uid": "conta7@teste.com",
+        "email": "conta7@teste.com",
+        "providerId": "password"
+      }
+    ]
+  },
+  {
+    "uid": "rqYvf07SuhhvmMKP1ceq22nvTiD2",
+    "email": "conta9@teste.com",
+    "emailVerified": false,
+    "disabled": false,
+    "metadata": {
+      "lastSignInTime": "Sat, 05 Dec 2026 15:01:03 GMT",
+      "creationTime": "Sat, 05 Dec 2026 15:01:03 GMT",
+      "lastRefreshTime": "Sat, 05 Dec 2026 15:01:03 GMT"
+    },
+    "passwordHash": "HXRrsmL_AtCtcgqZCTGIY8JAj08gCyflh9sccWLHgXulCkUwnGwUwYtdpS3y1Jg5LDDYUyZlRSs2QvkZ_yrdVw==",
+    "passwordSalt": "ayY6K7kmYhyhpQ==",
+    "tokensValidAfterTime": "Sat, 05 Dec 2026 15:01:03 GMT",
+    "providerData": [
+      {
+        "uid": "conta9@teste.com",
+        "email": "conta9@teste.com",
+        "providerId": "password"
+      }
+    ]
+  },
+  {
+    "uid": "xrPnHdeFBzbCSPJc6tJNbc0nOe52",
+    "email": "conta2@teste.com",
+    "emailVerified": false,
+    "disabled": false,
+    "metadata": {
+      "lastSignInTime": "Sat, 05 Dec 2026 15:44:36 GMT",
+      "creationTime": "Sat, 05 Dec 2026 14:51:28 GMT",
+      "lastRefreshTime": "Sat, 05 Dec 2026 15:44:36 GMT"
+    },
+    "passwordHash": "I8poA2XriHMsQVkiciWVg9LmDAbmXIQyTax3jmg00kCO4rc7_r6DO6IwsWg6J_AS6t7b-k8tcxm2aZXYo9LfhQ==",
+    "passwordSalt": "GxLF9_tUTZJ7_Q==",
+    "tokensValidAfterTime": "Sat, 05 Dec 2026 14:51:28 GMT",
+    "providerData": [
+      {
+        "uid": "conta2@teste.com",
+        "email": "conta2@teste.com",
+        "providerId": "password"
+      }
+    ]
+  },
+  {
+    "uid": "yPMjMn569JRlBMJo0OhKtO0cA952",
+    "email": "conta1@teste.com",
+    "emailVerified": false,
+    "disabled": false,
+    "metadata": {
+      "lastSignInTime": "Sat, 05 Dec 2026 14:43:20 GMT",
+      "creationTime": "Sat, 05 Dec 2026 14:40:38 GMT",
+      "lastRefreshTime": "Sat, 05 Dec 2026 14:43:20 GMT"
+    },
+    "passwordHash": "WcZ0hMkfaivrZTvn6W76fg3A7N3xxB6G-bWwm0NRrJQwG-mo1_iLo6JC3IhhHfZwWDPhUMIX7E4SDlqZf-dMrQ==",
+    "passwordSalt": "l65gMtss4coR5A==",
+    "tokensValidAfterTime": "Sat, 05 Dec 2026 14:40:38 GMT",
+    "providerData": [
+      {
+        "uid": "conta1@teste.com",
+        "email": "conta1@teste.com",
+        "providerId": "password"
+      }
+    ]
+  }
+]

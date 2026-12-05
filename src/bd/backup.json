@@ -1,0 +1,448 @@
+{
+  "games": {
+    "1xSG3dYUsWBtxT5LuPTI": {
+      "X": {
+        "uid": "yPMjMn569JRlBMJo0OhKtO0cA952",
+        "nome": "Usuario 1"
+      },
+      "O": {
+        "uid": "xrPnHdeFBzbCSPJc6tJNbc0nOe52",
+        "nome": "Usuario 2"
+      },
+      "vencedor": "EMPATE",
+      "turno": "O",
+      "board": [
+        "X",
+        "X",
+        "O",
+        "O",
+        "X",
+        "X",
+        "X",
+        "O",
+        "O"
+      ],
+      "status": "finished",
+      "pontuados": {
+        "yPMjMn569JRlBMJo0OhKtO0cA952": true,
+        "xrPnHdeFBzbCSPJc6tJNbc0nOe52": true
+      },
+      "__subcollections__": {}
+    },
+    "A2x50PeBKsSgdkjH82mM": {
+      "X": {
+        "uid": "RDLu6imOi7PvSEO0l9LsZiJw0Vj1",
+        "nome": "Usuario 6"
+      },
+      "O": {
+        "uid": "xrPnHdeFBzbCSPJc6tJNbc0nOe52",
+        "nome": "Usuario 2"
+      },
+      "vencedor": "O",
+      "turno": "X",
+      "board": [
+        "O",
+        "X",
+        "",
+        "O",
+        "X",
+        "X",
+        "O",
+        "",
+        ""
+      ],
+      "status": "finished",
+      "pontuados": {
+        "xrPnHdeFBzbCSPJc6tJNbc0nOe52": true,
+        "RDLu6imOi7PvSEO0l9LsZiJw0Vj1": true
+      },
+      "__subcollections__": {}
+    },
+    "GWVaQhKJpvs9AP87OvJO": {
+      "X": {
+        "uid": "EK0vx0peMtX2VvJx0NpfPk5Msqp2",
+        "nome": "Usuario 8"
+      },
+      "O": {
+        "uid": "8J6CsvqIJHSzSrl5tIIucibUoWz1",
+        "nome": "Usuario 4"
+      },
+      "vencedor": "O",
+      "turno": "X",
+      "board": [
+        "X",
+        "X",
+        "O",
+        "",
+        "O",
+        "X",
+        "O",
+        "",
+        ""
+      ],
+      "status": "finished",
+      "pontuados": {
+        "EK0vx0peMtX2VvJx0NpfPk5Msqp2": true,
+        "8J6CsvqIJHSzSrl5tIIucibUoWz1": true
+      },
+      "__subcollections__": {}
+    },
+    "KwnJQ1GGXgs4XQRkwItq": {
+      "X": {
+        "uid": "yPMjMn569JRlBMJo0OhKtO0cA952",
+        "nome": "Usuario 1"
+      },
+      "O": {
+        "uid": "xrPnHdeFBzbCSPJc6tJNbc0nOe52",
+        "nome": "Usuario 2"
+      },
+      "vencedor": "EMPATE",
+      "turno": "O",
+      "board": [
+        "X",
+        "X",
+        "O",
+        "O",
+        "O",
+        "X",
+        "X",
+        "O",
+        "X"
+      ],
+      "status": "finished",
+      "pontuados": {
+        "yPMjMn569JRlBMJo0OhKtO0cA952": true,
+        "xrPnHdeFBzbCSPJc6tJNbc0nOe52": true
+      },
+      "__subcollections__": {}
+    },
+    "UvATyVYtoLYURl1t3aX1": {
+      "X": {
+        "uid": "eG2asSu16yQYdDVKN3ZNsp9c42I2",
+        "nome": "Usuario 5"
+      },
+      "O": {
+        "uid": "KtxUC5jSR3YuFrFhDffwDRPP3dF3",
+        "nome": "Usuario 3"
+      },
+      "vencedor": "O",
+      "turno": "X",
+      "board": [
+        "O",
+        "",
+        "",
+        "O",
+        "X",
+        "X",
+        "O",
+        "",
+        "X"
+      ],
+      "status": "finished",
+      "pontuados": {
+        "eG2asSu16yQYdDVKN3ZNsp9c42I2": true,
+        "KtxUC5jSR3YuFrFhDffwDRPP3dF3": true
+      },
+      "__subcollections__": {}
+    },
+    "bwUw2Ff1V0kISeVrjcWe": {
+      "X": {
+        "uid": "8J6CsvqIJHSzSrl5tIIucibUoWz1",
+        "nome": "Usuario 4"
+      },
+      "O": null,
+      "board": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "turno": "X",
+      "status": "waiting",
+      "vencedor": null,
+      "pontuados": {},
+      "__subcollections__": {}
+    },
+    "cOYz0RMv6fUq9BqhFa1t": {
+      "X": {
+        "uid": "8J6CsvqIJHSzSrl5tIIucibUoWz1",
+        "nome": "Usuario 4"
+      },
+      "O": {
+        "uid": "xrPnHdeFBzbCSPJc6tJNbc0nOe52",
+        "nome": "Usuario 2"
+      },
+      "vencedor": "O",
+      "turno": "X",
+      "board": [
+        "X",
+        "X",
+        "O",
+        "",
+        "X",
+        "O",
+        "",
+        "",
+        "O"
+      ],
+      "status": "finished",
+      "pontuados": {
+        "xrPnHdeFBzbCSPJc6tJNbc0nOe52": true,
+        "8J6CsvqIJHSzSrl5tIIucibUoWz1": true
+      },
+      "__subcollections__": {}
+    },
+    "diRhTjpdR2JdkUQWFu5V": {
+      "X": {
+        "uid": "KtxUC5jSR3YuFrFhDffwDRPP3dF3",
+        "nome": "Usuario 3"
+      },
+      "O": {
+        "uid": "eG2asSu16yQYdDVKN3ZNsp9c42I2",
+        "nome": "Usuario 5"
+      },
+      "vencedor": "EMPATE",
+      "turno": "O",
+      "board": [
+        "O",
+        "X",
+        "O",
+        "X",
+        "X",
+        "O",
+        "X",
+        "O",
+        "X"
+      ],
+      "status": "finished",
+      "pontuados": {
+        "eG2asSu16yQYdDVKN3ZNsp9c42I2": true,
+        "KtxUC5jSR3YuFrFhDffwDRPP3dF3": true
+      },
+      "__subcollections__": {}
+    },
+    "gx9QkCQx3nc1i7y3jODm": {
+      "X": {
+        "uid": "EK0vx0peMtX2VvJx0NpfPk5Msqp2",
+        "nome": "Usuario 8"
+      },
+      "O": {
+        "uid": "8J6CsvqIJHSzSrl5tIIucibUoWz1",
+        "nome": "Usuario 4"
+      },
+      "vencedor": "X",
+      "turno": "O",
+      "board": [
+        "X",
+        "",
+        "O",
+        "",
+        "X",
+        "O",
+        "",
+        "",
+        "X"
+      ],
+      "status": "finished",
+      "pontuados": {
+        "EK0vx0peMtX2VvJx0NpfPk5Msqp2": true,
+        "8J6CsvqIJHSzSrl5tIIucibUoWz1": true
+      },
+      "__subcollections__": {}
+    },
+    "h9N0HIbUE5Nqk5pjSNqb": {
+      "X": {
+        "uid": "rqYvf07SuhhvmMKP1ceq22nvTiD2",
+        "nome": "Usuario 9"
+      },
+      "O": {
+        "uid": "xrPnHdeFBzbCSPJc6tJNbc0nOe52",
+        "nome": "Usuario 2"
+      },
+      "vencedor": "X",
+      "turno": "O",
+      "board": [
+        "",
+        "X",
+        "O",
+        "",
+        "X",
+        "O",
+        "",
+        "X",
+        ""
+      ],
+      "status": "finished",
+      "pontuados": {
+        "rqYvf07SuhhvmMKP1ceq22nvTiD2": true,
+        "xrPnHdeFBzbCSPJc6tJNbc0nOe52": true
+      },
+      "__subcollections__": {}
+    },
+    "hR8ycDHxHnUdabPA8iNe": {
+      "X": {
+        "uid": "KtxUC5jSR3YuFrFhDffwDRPP3dF3",
+        "nome": "Usuario 3"
+      },
+      "board": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "turno": "X",
+      "vencedor": null,
+      "pontuados": {},
+      "O": {
+        "uid": "eG2asSu16yQYdDVKN3ZNsp9c42I2",
+        "nome": "Usuario 5"
+      },
+      "status": "playing",
+      "__subcollections__": {}
+    },
+    "mSfgEHheUYs0MOlulH4m": {
+      "X": {
+        "uid": "EK0vx0peMtX2VvJx0NpfPk5Msqp2",
+        "nome": "Usuario 8"
+      },
+      "O": {
+        "uid": "8J6CsvqIJHSzSrl5tIIucibUoWz1",
+        "nome": "Usuario 4"
+      },
+      "vencedor": "X",
+      "turno": "O",
+      "board": [
+        "X",
+        "O",
+        "O",
+        "O",
+        "O",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      "status": "finished",
+      "pontuados": {
+        "EK0vx0peMtX2VvJx0NpfPk5Msqp2": true,
+        "8J6CsvqIJHSzSrl5tIIucibUoWz1": true
+      },
+      "__subcollections__": {}
+    },
+    "mU7SEv34J3ZKe7Ux1Ypc": {
+      "X": {
+        "uid": "EK0vx0peMtX2VvJx0NpfPk5Msqp2",
+        "nome": "Usuario 8"
+      },
+      "O": {
+        "uid": "8J6CsvqIJHSzSrl5tIIucibUoWz1",
+        "nome": "Usuario 4"
+      },
+      "vencedor": "X",
+      "turno": "O",
+      "board": [
+        "X",
+        "O",
+        "X",
+        "O",
+        "X",
+        "O",
+        "O",
+        "X",
+        "X"
+      ],
+      "status": "finished",
+      "pontuados": {
+        "EK0vx0peMtX2VvJx0NpfPk5Msqp2": true,
+        "8J6CsvqIJHSzSrl5tIIucibUoWz1": true
+      },
+      "__subcollections__": {}
+    },
+    "odYkQgHBOjSIADkxQeRC": {
+      "X": {
+        "uid": "rqYvf07SuhhvmMKP1ceq22nvTiD2",
+        "nome": "Usuario 9"
+      },
+      "O": {
+        "uid": "xrPnHdeFBzbCSPJc6tJNbc0nOe52",
+        "nome": "Usuario 2"
+      },
+      "vencedor": "X",
+      "turno": "O",
+      "board": [
+        "X",
+        "",
+        "O",
+        "X",
+        "",
+        "O",
+        "X",
+        "",
+        ""
+      ],
+      "status": "finished",
+      "pontuados": {
+        "rqYvf07SuhhvmMKP1ceq22nvTiD2": true,
+        "xrPnHdeFBzbCSPJc6tJNbc0nOe52": true
+      },
+      "__subcollections__": {}
+    }
+  },
+  "users": {
+    "8J6CsvqIJHSzSrl5tIIucibUoWz1": {
+      "nome": "Usuario 4",
+      "pontos": 3,
+      "__subcollections__": {}
+    },
+    "EK0vx0peMtX2VvJx0NpfPk5Msqp2": {
+      "nome": "Usuario 8",
+      "pontos": 9,
+      "__subcollections__": {}
+    },
+    "KtxUC5jSR3YuFrFhDffwDRPP3dF3": {
+      "nome": "Usuario 3",
+      "pontos": 4,
+      "__subcollections__": {}
+    },
+    "RDLu6imOi7PvSEO0l9LsZiJw0Vj1": {
+      "nome": "Usuario 6",
+      "pontos": 0,
+      "__subcollections__": {}
+    },
+    "eG2asSu16yQYdDVKN3ZNsp9c42I2": {
+      "nome": "Usuario 5",
+      "pontos": 1,
+      "__subcollections__": {}
+    },
+    "nhXKyqDxaDacEWghkt4oFI77YE43": {
+      "nome": "Usuario 7",
+      "pontos": 0,
+      "__subcollections__": {}
+    },
+    "rqYvf07SuhhvmMKP1ceq22nvTiD2": {
+      "nome": "Usuario 9",
+      "pontos": 6,
+      "__subcollections__": {}
+    },
+    "xrPnHdeFBzbCSPJc6tJNbc0nOe52": {
+      "nome": "Usuario 2",
+      "pontos": 8,
+      "__subcollections__": {}
+    },
+    "yPMjMn569JRlBMJo0OhKtO0cA952": {
+      "nome": "Usuario 1",
+      "pontos": 2,
+      "__subcollections__": {}
+    }
+  }
+}
