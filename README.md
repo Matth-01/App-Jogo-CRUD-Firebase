@@ -1,24 +1,44 @@
-# TÍTULO DO PROJETO
+# O or X Online
 
 `PPC-CC: PUC Poços de Caldas - Ciência da Computação`
 
-`Disciplina: NOME DA DISCIPLINA`
+`Disciplina: Engenharia de Aplicações Móveis`
 
-`20XX - Semestre XX`
+`2026 - 2º Semestre`
 
 ## Integrantes
 
-- Jeff Bezos (Usuário GitHub - E-mail GitHub)
-- Bill Gates (Usuário GitHub - E-mail GitHub)
-- Larry Ellison (Usuário GitHub - E-mail GitHub)
-- Mark Zuckerberg (Usuário GitHub - E-mail GitHub)
+- Matheus Henrique Felizardo (Matth-01 - matheushfelizardo@gmail.com)
 
 ## Professor
 
-- Mestre Yoda
+- Will Ricardo dos Santos Machado
 
-<BR/>
-<i>*Os conteúdos a serem entregues são alinhados conforme solicitado pelo(a) professor(a) da disciplina.</i>
+## QR Code da Aplicação
+
+<p align="center">
+  <img src="docs/qrcode-expo-go.png" alt="QR Code para abrir o app no Expo Go" width="220">
+</p>
+
+
+# Descrição
+
+Aplicativo mobile de jogo da velha multiplayer, desenvolvido em React Native com Expo e Firebase.
+
+Funcionalidades:
+
+- Cadastro e login de usuários (nome, e-mail e senha)
+- Partidas multiplayer por turnos, com atualização em tempo real
+- Pontuação: vitória = 3 pontos, empate = 1, derrota = 0
+- Ranking
+
+Tecnologias:
+
+- React Native e React (hooks)
+- Expo (SDK 54), Expo Go e Expo Snack
+- Firebase Authentication e Cloud Firestore
+- Firebase JS SDK 8.10.1
+- AsyncStorage
 
 
 # Documentação
