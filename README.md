@@ -17,7 +17,7 @@
 ## QR Code da Aplicação
 
 <p align="center">
-  <img src="docs/qrcode-expo-go.png" alt="QR Code para abrir o app no Expo Go" width="220">
+  <img src="docs/img/qrcode-expo-go.png" alt="QR Code para abrir o app no Expo Go" width="220">
 </p>
 
 
